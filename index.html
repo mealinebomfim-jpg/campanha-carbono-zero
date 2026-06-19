@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campanha Indústria Carbono Zero</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* estilo básico */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', courier;
+            line-height: 1.6;
+            color: #1e293b; 
+            background-color: #fafafa;
+            scroll-behavior: smooth;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* navegação  */
+        header {
+            position: sticky;
+            top: 0;
+            background-color: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+        }
+
+        .logo {
+            color: #0f172a;
+            font-size: 1.2rem;
+            font-weight: 800;
+            text-decoration: none;
+            letter-spacing: -0.5px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .logo::before {
+            content: '';
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            background-color: #10b981; 
+            border-radius: 50%;
+        }
+
+        nav {
+            display: flex;
+            gap: 28px;
+        }
+
+        nav a {
+            color: #64748b;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+        nav a:hover {
+            color: #10b981;
+        }
+
+        /* seção inicial */
+        #inicio {
+            min-height: 85vh;
+            background: radial-gradient(circle at top right, rgba(16, 185, 129, 0.08), transparent 100%),
+                        radial-gradient(circle at bottom left, rgba(15, 23, 42, 0.03), transparent 100%),
+                        #ffffff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 60px 24px;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.03);
+        }
+
+        #inicio h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: #0f172a;
+            margin-bottom: 24px;
+            letter-spacing: -1.5px;
+            max-width: 850px;
+            line-height: 1.15;
+        }
+
+        #inicio p {
+            font-size: 1.25rem;
+            max-width: 650px;
+            margin-bottom: 40px;
+            color: #475569;
+            font-weight: 400;
+        }
+
+        /* botões */
+        .btn-cta {
+            display: inline-block;
+            background-color: #0f172a;
+            color: #ffffff;
+            padding: 14px 32px;
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 6px;
+            transition: all 0.2s ease;
+            border: 1px solid #0f172a;
+            cursor: pointer;
+        }
+
+        .btn-cta:hover {
+            background-color: #ffffff;
+            color: #0f172a;
+            transform: translateY(-1px);
+            box-shadow: 0 10px 20px rgba(15, 23, 42, 0.05);
+        }
+
+        
+        section {
+            padding: 100px 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: #0f172a;
+            margin-bottom: 16px;
+            letter-spacing: -0.75px;
+        }
+
+        /* seção sobre a campanha */
+        #campanha {
+            background-color: #ffffff;
+        }
+
+        .campanha-container {
+            display: flex;
+            justify-content: center;
+            margin-top: 48px;
+        }
+
+        .campanha-texto {
+            font-size: 1.1rem;
+            color: #475569;
+            text-align: justify;
+            max-width: 760px;
+            line-height: 1.75;
+        }
+
+        .campanha-texto p {
+            margin-bottom: 24px;
+        }
+
+        .campanha-texto strong {
+            color: #0f172a;
+            font-weight: 600;
+        }
+
+        /* seção das ações*/
+        #acoes {
+            background-color: #f8fafc; 
+            border-top: 1px solid rgba(0, 0, 0, 0.03);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.03);
+        }
+
+        .cards-wrapper {
+            max-width: 1140px;
+            margin: 50px auto 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 32px;
+        }
+
+        .card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            padding: 40px 32px;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            text-align: left;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.04);
+            border-color: rgba(16, 185, 129, 0.3);
+        }
+
+        .card h3 {
+            color: #0f172a;
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+            letter-spacing: -0.3px;
+        }
+
+        .card p {
+            color: #64748b;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* seção participação */
+        #participe {
+            background-color: #ffffff;
+        }
+
+        .form-container {
+            max-width: 580px;
+            margin: 48px auto 0 auto;
+            background-color: #ffffff;
+            padding: 48px;
+            border-radius: 16px;
+            border: 1px solid rgba(0, 0, 0, 0.08);
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.02);
+        }
+
+        .form-container p {
+            text-align: center;
+            color: #64748b;
+            margin-bottom: 36px;
+            font-size: 0.95rem;
+        }
+
+        .form-group {
+            margin-bottom: 24px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #334155;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            font-family: inherit;
+            color: #0f172a;
+            outline: none;
+            background-color: #f8fafc;
+            transition: all 0.2s ease;
+        }
+
+        .form-group input:focus, .form-group select:focus {
+            border-color: #10b981;
+            background-color: #ffffff;
+            box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.1);
+        }
+
+        .btn-submit {
+            width: 100%;
+            background-color: #10b981;
+            color: white;
+            border: none;
+            padding: 16px;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .btn-submit:hover {
+            background-color: #059669;
+            box-shadow: 0 8px 20px rgba(16, 185, 129, 0.2);
+        }
+
+        /* rodapé */
+        footer {
+            background-color: #0f172a;
+            color: #94a3b8;
+            text-align: center;
+            padding: 60px 24px;
+            font-size: 0.9rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        footer p {
+            margin-bottom: 12px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* responsividade */
+        @media (max-width: 768px) {
+            header {
+                padding: 16px 24px;
+                flex-direction: column;
+                gap: 16px;
+            }
+            nav {
+                gap: 20px;
+            }
+            #inicio h1 {
+                font-size: 2.4rem;
+            }
+            #inicio p {
+                font-size: 1.1rem;
+            }
+            section {
+                padding: 60px 24px;
+            }
+            .form-container {
+                padding: 32px 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- navegação -->
+    <header>
+        <a href="#inicio" class="logo">CARBONO ZERO</a>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#campanha">A Campanha</a>
+            <a href="#acoes">Ações Sustentáveis</a>
+            <a href="#participe">Participe</a>
+        </nav>
+    </header>
+
+    <!-- pág inicial -->
+    <section id="inicio">
+        <h1>O Futuro da Indústria é </h1>
+        <h1>Carbono Zero</h1>
+        <p>A urgência climática exige uma nova postura. Descubra como a inovação e o mercado de créditos de carbono estão redefinindo o ecossistema fabril.</p>
+        <a href="#participe" class="btn-cta">Apoiar a Campanha</a>
+    </section>
+
+    <!-- sobre a campanha -->
+    <section id="campanha">
+        <h2 class="section-title">A Corrida Contra o Tempo</h2>
+        <div class="campanha-container">
+            <div class="campanha-texto">
+                <p>A atividade industrial global é o motor da nossa economia, mas também representa uma das maiores fontes de emissões de gases de efeito estufa. Continuar no modelo tradicional ameaça a estabilidade climática do nosso planeta e a sobrevivência das futuras gerações.</p>
+                <p>A nossa campanha nasce com a missão de conscientizar e guiar a transformação. <strong>Descarbonizar</strong> não significa frear o progresso ou produzir menos; trata-se de modernizar os parques fabris, adotar matrizes energéticas limpas e criar uma economia circular onde a neutralidade ecológica vira o maior ativo competitivo de uma marca.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- pilares  -->
+    <div id="acoes">
+        <section>
+            <h2 class="section-title">Pilares da Mudança</h2>
+            <div class="cards-wrapper">
+                
+                <!-- card 1 -->
+                <div class="card">
+                    <h3>Auditoria Climática</h3>
+                    <p>Mapear e calcular a Pegada de Carbono de cada processo produtivo. Descobrir onde estão os gargalos de poluição é o primeiro passo para traçar metas reais de redução de CO₂.</p>
+                </div>
+
+                <!-- card 2 -->
+                <div class="card">
+                    <h3>Transição Energética</h3>
+                    <p>Substituir combustíveis fósseis poluentes, como carvão e óleo diesel, por fontes 100% renováveis de energia (solar fotovoltaica, eólica ou biomassa sustentável) nas fábricas.</p>
+                </div>
+
+                <!-- card 3 -->
+                <div class="card">
+                    <h3>Créditos de Carbono</h3>
+                    <p>Neutralizar as emissões inevitáveis que a tecnologia atual ainda não consegue zerar, investindo financeiramente e comprando créditos de projetos certificados de reflorestamento.</p>
+                </div>
+
+            </div>
+        </section>
+    </div>
+
+    <!-- formulário -->
+    <section id="participe">
+        <h2 class="section-title">Faça Parte! </h2>
+        <div class="form-container">
+            <p>Assine o nosso manifesto informativo. Cadastre-se para apoiar o movimento e receba em seu e-mail o Guia Prático de Descarbonização Industrial.</p>
+            
+            <form id="meuFormulario">
+                <div class="form-group">
+                    <label for="nome">Nome Completo</label>
+                    <input type="text" id="nome" placeholder="Digite seu nome..." required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Seu Melhor E-mail</label>
+                    <input type="email" id="email" placeholder="nome@exemplo.com" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="ocupacao">Sua Ocupação</label>
+                    <select id="ocupacao" required>
+                        <option value="">Selecione uma opção...</option>
+                        <option value="estudante">Estudante / Acadêmico</option>
+                        <option value="profissional">Profissional da Indústria</option>
+                        <option value="cidadao">Cidadão Consciente</option>
+                    </select>
+                </div>
+                
+                <button type="submit" class="btn-submit">Assinar Manifesto</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- rodapé -->
+    <footer>
+        <p>© 2026 Campanha Indústria Carbono Zero - Projeto Integrador.</p>
+        <p>Desenvolvido por Aline Bomfim, aluna Liga Steam Feira de Santana, sob orientação do Professor Alexandre (contém ajuda de Inteligência Artificial).</p>
+        <p style="font-size: 0.8rem; opacity: 0.6; margin-top: 15px;">Em conformidade com o objetivo de Desenvolvimento Sustentável 13 da ONU (Ação Contra a Mudança Global do Clima).</p>
+    </footer>
+
+    <!-- JS eventos -->
+    <script>
+        document.getElementById('meuFormulario').addEventListener('submit', function(event) {
+            event.preventDefault(); 
+            
+            const nome = document.getElementById('nome').value;
+            const email = document.getElementById('email').value;
+            
+            alert(`Obrigado pelo apoio, ${nome}! Seu e-mail (${email}) foi registrado em nossa campanha e o Guia será enviado em instantes.`);
+            
+            this.reset();
+        });
+    </script>
+</body>
+</html>
+    
+  </body>
+  
+</html>
